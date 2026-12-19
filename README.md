@@ -6,11 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/sakthisei24-creator/day-5/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/sakthisei24-creator/day-5/tree/master/0205-isomorphic-strings) |
+| [0771-jewels-and-stones](https://github.com/sakthisei24-creator/day-5/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/sakthisei24-creator/day-5/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/sakthisei24-creator/day-5/tree/master/0205-isomorphic-strings) |
+| [0771-jewels-and-stones](https://github.com/sakthisei24-creator/day-5/tree/master/0771-jewels-and-stones) |
 ## Array
 |  |
 | ------- |
